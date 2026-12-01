@@ -26,7 +26,7 @@ Use Python 3.8+ for this development prototype; check exact Flask and Python sup
 - File selection previews the filename only; PDF/Excel extraction and OpenAI integration are not implemented.
 - GPIO/I²C assignments are intentionally blank; baud rate and calibration parameters are proposals.
 - All device tests, readings, calibration and conveyor commands are simulations. Real camera, serial, printer and firmware integration are pending.
-- The UI is offline-first with standalone HTML/CSS/JS. Bootstrap 5 and Tajawal can be vendored locally later; current fallback is system fonts and custom CSS. No external CDN dependency.
+- The UI is offline-first with standalone HTML/CSS/JS. Bootstrap 5.3.3 CSS (RTL and LTR) and its MIT license are vendored locally. Tajawal can be vendored later; system fonts are the current fallback. No external CDN dependency.
 
 ## Integration next
 Agree serial message contracts, real sensor model/pin mapping, fail-safe motor behavior, and actual storage workflow with IoT developer. Add one hardware service owning the serial port; validate on Jetson before enabling any real motion. A physical emergency stop is mandatory and independent of this application.
