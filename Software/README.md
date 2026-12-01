@@ -1,13 +1,32 @@
-# Software — البرمجيات
+# STOX Software — Touchscreen prototype
 
-**Owner / المسؤول:** Software Developer (أنت).
+**Owner:** Software Developer. Coordinate physical interfaces with the IoT developer.
 
-Python application running on Jetson Nano 2GB. Flask web UI, SQLite inventory, order import (PDF/Excel), document AI, barcode matching, storage allocation, receipts, inbound/outbound and inventory reports.
+This initial Flask application includes Arabic/English RTL/LTR touch UI, dashboard, inbound/outbound demo, inventory, warehouse map, simulated conveyor control and device/sensor settings. It does not send hardware commands.
 
-- Own application code, UI, database, configuration and business rules.
-- Own the Jetson-side serial adapter and simulation mode; agree hardware events with IoT developer.
-- Keep hardware access in one service/worker. Do not open the serial port separately from each web request.
-- Use actual confirmed movements, unique scan IDs and database transactions to prevent duplicate stock updates.
-- Validate package versions on Jetson before implementation.
+## Run on Windows or Linux (development)
+From the repository:
+```sh
+cd Software
+python -m venv .venv
+```
+Activate the environment: Windows PowerShell: `.venv\Scripts\Activate.ps1`; Linux: `source .venv/bin/activate`.
 
-لا يبرمج هذا القسم ESP32 أو دوائر المحركات؛ التكامل مع Firmware بالتنسيق مع زميل IoT.
+```sh
+python -m pip install -r requirements.txt
+python app.py
+```
+Open http://127.0.0.1:5000. For the exhibition, use the browser fullscreen button or configure Chromium kiosk after Jetson validation.
+
+Use Python 3.8+ for this development prototype; check exact Flask and Python support before deployment. JetPack 4 / Ubuntu 18.04 is legacy and is not validated. Do not expose this development server to a public network.
+
+## Current scope
+- Settings are saved in local SQLite (stox.sqlite3, ignored by Git).
+- Demonstration stock is in browser memory only, reset on refresh. Four sections have illustrative capacity of five units each.
+- File selection previews the filename only; PDF/Excel extraction and OpenAI integration are not implemented.
+- GPIO/I²C assignments are intentionally blank; baud rate and calibration parameters are proposals.
+- All device tests, readings, calibration and conveyor commands are simulations. Real camera, serial, printer and firmware integration are pending.
+- The UI is offline-first with standalone HTML/CSS/JS. Bootstrap 5 and Tajawal can be vendored locally later; current fallback is system fonts and custom CSS. No external CDN dependency.
+
+## Integration next
+Agree serial message contracts, real sensor model/pin mapping, fail-safe motor behavior, and actual storage workflow with IoT developer. Add one hardware service owning the serial port; validate on Jetson before enabling any real motion. A physical emergency stop is mandatory and independent of this application.
