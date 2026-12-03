@@ -1,4 +1,4 @@
-"""STOX touchscreen prototype. Simulation only; no hardware commands."""
+"""النموذج الأولي لشاشة لمس STOX. محاكاة فقط؛ لا توجد أوامر للأجهزة."""
 import json
 import sqlite3
 from pathlib import Path
