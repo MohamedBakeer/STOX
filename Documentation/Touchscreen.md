@@ -1,9 +1,15 @@
-# STOX touchscreen MVP
+# النموذج الأولي لشاشة لمس STOX
 
-Target: 200 × 100 cm exhibition prototype, Jetson Nano 2GB touchscreen and ESP32. Arabic default, English toggle, touch-sized controls, high-contrast navy/blue brand. Designed for landscape screens with responsive fallback.
+## الهدف
+نموذج معرض 200 × 100 سم مع Jetson Nano 2GB وشاشة لمس وESP32. العربية افتراضياً مع خيار الإنجليزية، وأزرار مناسبة للمس وهوية كحلية وزرقاء عالية التباين. تصميم أفقي متجاوب.
 
-Screens: overview; inbound; outbound; inventory; warehouse A–D; robot controls/log; hardware settings.
+## الشاشات
+الرئيسية، الاستلام، الإخراج، المخزون، خريطة المستودع A–D، التحكم بالروبوت وسجل العمليات، وإعدادات الأجهزة.
 
-Settings cover Jetson host status, ESP32 serial port/baud/timeout, camera index, printer destination, entry and exit presence sensors, HX711 scale, length/width/height ToF, basket sensor and conveyor driver. Each proposed device has enable, pin/address, offset, scale and threshold, and clearly labeled simulated test/zero. The final hardware bill of materials, pin mapping and calibration formula require IoT approval.
+## الإعدادات
+حالة Jetson، منفذ ESP32 وسرعة الاتصال والمهلة، رقم الكاميرا ووجهة الطابعة، حساسات الدخول والخروج، ميزان HX711، حساسات ToF للطول والعرض والارتفاع، حساس السلة ومشغل السير.
 
-Software developer owns UI, settings persistence and the eventual hardware service. IoT developer owns firmware, wiring, calibration and independent physical safety. This commit intentionally implements UI simulation only; no physical command path exists.
+لكل عنصر مقترح تفعيل ومنفذ أو عنوان وإزاحة ومعامل قياس وحد تنبيه واختبار وتصفير تجريبيان معلّمان بوضوح. تعتمد قائمة المكونات وتوزيع المنافذ ومعادلة المعايرة بعد مراجعة مبرمج IoT.
+
+## المسؤوليات
+يتولى مبرمج البرمجيات الواجهات وحفظ الإعدادات وخدمة الأجهزة مستقبلاً؛ ويتولى مبرمج IoT البرمجيات المضمنة والتوصيلات والمعايرة والسلامة المادية المستقلة. التطبيق الحالي محاكاة فقط ولا يرسل أوامر فعلية.

@@ -1,33 +1,34 @@
-<p align="center"><img src="Branding/STOX.png" width="128" alt="STOX logo"></p>
+<p align="center"><img src="Branding/STOX.png" width="128" alt="شعار STOX"></p>
 
-# STOX — Intelligent Warehouse Automation
+# STOX — أتمتة المستودعات الذكية
 
-**Smart Tracking & Operations eXecution**
+**Smart Tracking & Operations eXecution — التتبع الذكي وتنفيذ العمليات التشغيلية**
 
-*Scan. Store. Control. | امسح. خزّن. تحكّم.*
+*امسح. خزّن. تحكّم.*
 
-STOX is an AIoT-powered smart warehouse automation system integrating IoT, computer vision, intelligent inventory management, and automated product scanning using Jetson Nano and ESP32.
+منظومة ذكية تجمع بين الذكاء الاصطناعي وإنترنت الأشياء والرؤية الحاسوبية وإدارة المخزون والمسح الآلي باستخدام Jetson Nano وESP32.
 
-## MVP | النموذج الأولي
-A 200 × 100 cm exhibition table with four storage sections (A–D), one conveyor, a scanning station, a collection basket, a touchscreen and a receipt printer. Workers manually place goods in the assigned storage location.
+## النموذج الأولي للمعرض
+طاولة 200 × 100 سم تضم أربعة أقسام A–D وسيراً متحركاً ومحطة مسح وسلة وشاشة لمس وطابعة إيصالات. ينقل العامل البضائع إلى مواقع التخزين المحددة يدوياً.
+الهدف هو استيراد الطلبيات من PDF وExcel ومطابقة الباركود والكميات وقياس المنتجات وتخصيص مواقع التخزين وإصدار الإيصالات. يؤكد العامل التخزين الفعلي قبل تحديث الرصيد المتاح.
 
-محطة مصغرة تستورد الطلبيات من PDF/Excel، وتطابق الباركود والكميات، وتقيس المنتجات وتخصص مواقع التخزين وتصدر إيصالات الاستلام والإخراج. يؤكد العامل التخزين الفعلي قبل تحديث الرصيد المتاح.
-
-## Repository map | هيكل المستودع
-| Directory | Responsibility / المسؤولية |
+## هيكل المستودع والمسؤوليات
+| المجلد | المسؤول والمهام |
 |---|---|
-| [Software](Software/) | Software developer — Python application on Jetson, UI, SQLite, orders, AI and hardware integration |
-| [Firmware](Firmware/) | IoT developer — ESP32 C++ firmware, sensors and motors |
-| [Hardware](Hardware/) | IoT developer — mechanical design, wiring, components and safety |
-| [Documentation](Documentation/) | Both — architecture, serial protocol, MVP and testing |
-| [Branding](Branding/) | Both — visual identity; software developer integrates assets |
-| [Assets](Assets/) | Both — exhibition media and reference materials |
+| [Software](Software/) | مبرمج البرمجيات: Python على Jetson، الواجهات، SQLite، الطلبيات، الذكاء الاصطناعي وتكامل الأجهزة |
+| [Firmware](Firmware/) | مبرمج IoT: برمجة ESP32 بلغة C++ والحساسات والمحركات |
+| [Hardware](Hardware/) | مبرمج IoT: التصميم الميكانيكي والتوصيلات والمكونات والسلامة |
+| [Documentation](Documentation/) | كلا المبرمجين: المعمارية والبروتوكول والنموذج والاختبارات |
+| [Branding](Branding/) | اعتماد مشترك للهوية، ويدمجها مبرمج البرمجيات |
+| [Assets](Assets/) | كلا المبرمجين: وسائط المعرض والمواد المرجعية |
 
-## Technology
-Python, Flask, SQLite, HTML/CSS/JavaScript, Bootstrap, OpenCV, PySerial, OpenAI API; ESP32 C++ (Arduino framework); USB Serial / JSON.
-Versions must be checked against the actual Jetson Nano OS and available RAM.
+## التقنيات
+Python، Flask، SQLite، HTML/CSS/JavaScript، Bootstrap، OpenCV، PySerial، OpenAI API، وC++ على ESP32 باستخدام Arduino Framework. الاتصال عبر USB Serial وJSON. يجب اختبار توافق الإصدارات مع نظام Jetson والذاكرة المتاحة.
 
-## Collaboration
-Software and IoT can work independently using simulated hardware events and an agreed serial contract. Changes to the interface require joint review. Never commit credentials, actual supplier invoices or personal data.
+## التعاون
+يعمل المبرمجان بالتوازي باستخدام أحداث الأجهزة المحاكاة وبروتوكول متفق عليه. تخضع تغييرات واجهة التكامل للمراجعة المشتركة. يمنع رفع بيانات الدخول أو فواتير الموردين الحقيقية أو البيانات الشخصية.
 
-Status: project skeleton only. No implementation or tested hardware yet.
+## الحالة الحالية
+واجهات تفاعلية في وضع المحاكاة وحفظ إعدادات الأجهزة محلياً. الربط الحقيقي وتحليل المستندات بالذكاء الاصطناعي واختبار Jetson لم تنفذ بعد.
+
+راجع [تعليمات التشغيل](Software/README.md) و[توثيق شاشة اللمس](Documentation/Touchscreen.md).

@@ -1,7 +1,7 @@
-# Assets — الوسائط
+# وسائط المشروع — Assets
 
-**Owners / المسؤولية:** Both developers.
+**المسؤولية:** كلا المبرمجين.
 
-Store exhibition mockups, prototype photographs, demo videos, diagrams, screenshots and sample documents. Software developer handles UI media; IoT developer handles hardware photos and assembly videos.
+يحفظ هنا تصاميم المعرض وصور النموذج والفيديوهات والمخططات ولقطات الشاشة والمستندات التجريبية. يتولى مبرمج البرمجيات وسائط الواجهات، ومبرمج IoT صور المعدات وفيديوهات التجميع.
 
-Use synthetic demonstration orders, not confidential invoices. Keep large videos outside Git or use Git LFS if appropriate. Logo master files belong in Branding.
+تستخدم طلبيات اصطناعية بدلاً من الفواتير السرية. تحفظ الفيديوهات الكبيرة خارج Git أو باستخدام Git LFS. تحفظ أصول الشعار في Branding.

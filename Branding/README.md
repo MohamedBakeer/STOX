@@ -1,12 +1,12 @@
-# Branding — الهوية البصرية
+# الهوية البصرية — Branding
 
-**Owners / المسؤولية:** Shared approval; software developer integrates brand assets.
+**المسؤولية:** اعتماد مشترك، ويدمج مبرمج البرمجيات الهوية.
 
-- STOX.png — transparent 256 × 256 logo.
-- STOX.ico — 256 × 256 PNG-encoded Windows icon.
-- Colors: navy #051850, electric blue #0452F5, white #FFFFFF.
-- Symbol: package, X and scanner corners.
-- Name: STOX — Smart Tracking & Operations eXecution.
-- Slogan: Scan. Store. Control.
+- STOX.png: شعار شفاف 256 × 256 بكسل.
+- STOX.ico: أيقونة ICO تحتوي على PNG بمقاس 256 × 256.
+- الألوان: كحلي #051850، أزرق كهربائي #0452F5، أبيض #FFFFFF.
+- الرمز: صندوق وحرف X وزوايا إطار المسح.
+- الاسم: STOX — Smart Tracking & Operations eXecution.
+- الشعار اللفظي: امسح. خزّن. تحكّم. (Scan. Store. Control.)
 
-Initial identity concept; trademark availability has not been checked.
+هوية مبدئية؛ لم يتحقق من توفر العلامة التجارية.

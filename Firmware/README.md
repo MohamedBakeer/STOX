@@ -1,13 +1,13 @@
-# Firmware — البرمجيات المضمنة
+# البرمجيات المضمنة — Firmware
 
-**Owner / المسؤول:** IoT Developer (مبرمج إنترنت الأشياء).
+**المسؤول:** مبرمج IoT.
 
-ESP32 firmware in C++ using the Arduino framework. Controls conveyor motor driver, presence sensors, weighing and dimension sensors. Exchanges newline-delimited JSON over USB Serial with Jetson.
+برمجيات ESP32 بلغة C++ باستخدام Arduino Framework تتحكم في مشغل محرك السير وحساسات وجود المنتجات والوزن والأبعاد، وتتبادل رسائل JSON المفصولة بأسطر عبر USB Serial مع Jetson.
 
-- Read and calibrate sensors; manage motor state and report errors.
-- Implement safe stop on communication timeout, jam or sensor failure.
-- A physical emergency-stop circuit must cut hazardous motion independently of software.
-- Never restart automatically after emergency stop or power recovery.
-- Maintain pin assignments and firmware build instructions here.
+- قراءة الحساسات ومعايرتها وإدارة حالة المحرك والإبلاغ عن الأخطاء.
+- تنفيذ إيقاف آمن عند انتهاء مهلة الاتصال أو الانحشار أو فشل الحساسات.
+- توفير دائرة إيقاف طوارئ مادية مستقلة عن البرمجيات لقطع الحركة الخطرة.
+- منع إعادة التشغيل التلقائي بعد إيقاف الطوارئ أو عودة الكهرباء.
+- توثيق توزيع المنافذ وتعليمات بناء البرمجيات المضمنة هنا.
 
-The software developer consumes the agreed protocol; no stock or database logic belongs in firmware.
+يستخدم مبرمج البرمجيات البروتوكول المتفق عليه؛ ولا يوضع منطق المخزون أو قاعدة البيانات داخل Firmware.

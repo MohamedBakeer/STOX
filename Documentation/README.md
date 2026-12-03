@@ -1,9 +1,11 @@
-# Documentation — التوثيق
+# توثيق المشروع — Documentation
 
-**Owners / المسؤولية:** Both developers.
+**المسؤولية:** كلا المبرمجين.
 
-Software developer documents inventory workflow, database and application. IoT developer documents wiring, calibration and device behavior. Both agree the serial contract, architecture, test cases, MVP demonstration and safety checklist.
+يوثق مبرمج البرمجيات سير المخزون وقاعدة البيانات والتطبيق، ويوثق مبرمج IoT التوصيلات والمعايرة وسلوك الأجهزة. يتفق الطرفان على البروتوكول والمعمارية وحالات الاختبار وعرض النموذج وقائمة تحقق السلامة.
 
-First integration milestone: verify Jetson environment, then test USB Serial START/STOP/STATUS with simulated responses before powering the motor. Test loss of communication and emergency stop separately.
+أول مرحلة للتكامل: التحقق من بيئة Jetson، ثم اختبار START وSTOP وSTATUS عبر USB Serial باستجابات محاكاة قبل تغذية المحرك بالطاقة. يختبر انقطاع الاتصال وإيقاف الطوارئ بشكل مستقل.
 
-Serial messages, baud rate, acknowledgements, timeouts and error handling are decisions to finalize jointly before coding.
+تحدد صيغة الرسائل وسرعة الاتصال والتأكيدات والمهل ومعالجة الأخطاء بصورة مشتركة قبل الربط الحقيقي.
+
+راجع [شاشة اللمس](Touchscreen.md).
