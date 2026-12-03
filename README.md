@@ -32,3 +32,7 @@ Python، Flask، SQLite، HTML/CSS/JavaScript، Bootstrap، OpenCV، PySerial، 
 واجهات تفاعلية في وضع المحاكاة وحفظ إعدادات الأجهزة محلياً. الربط الحقيقي وتحليل المستندات بالذكاء الاصطناعي واختبار Jetson لم تنفذ بعد.
 
 راجع [تعليمات التشغيل](Software/README.md) و[توثيق شاشة اللمس](Documentation/Touchscreen.md).
+
+## المعدات
+
+راجع [قائمة معدات النموذج الأولي](Hardware/BOM.md) و[خيارات ربط الأجهزة](Hardware/Architecture.md). يجري تقييم التحكم المباشر من Jetson كبديل للربط عبر ESP32؛ لا يزال الاختيار النهائي قيد الاختبار.
